@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Fetal Movement Monitor
+title: Fetal movement monitor
 description: Master's Project on a multi-modal sensor device to recognise fetal movements using machine learning.
 img: assets/img/Lady.jpg
 importance: 3

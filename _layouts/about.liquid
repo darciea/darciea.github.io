@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<div class="post">
+<div class="post{% if page.profile.style == 'classic' %} about-classic{% endif %}">
   <header class="post-header">
     <h1 class="post-title">
       {% if site.title == 'blank' %}
@@ -15,7 +15,7 @@ layout: default
   </header>
 
   <article>
-    {% if page.profile %}
+    {% if page.profile and page.profile.align != 'bottom' %}
       <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
         {% if page.profile.image %}
           {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
@@ -39,6 +39,19 @@ layout: default
     {% endif %}
 
     <div class="clearfix">{{ content }}</div>
+
+    {% if page.profile and page.profile.align == 'bottom' and page.profile.image %}
+      <figure class="profile-bottom">
+        {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+        {%
+          include figure.liquid loading="eager" path=profile_image_path class="img-fluid profile-photo" sizes="400px" alt=page.profile.image
+          cache_bust=true
+        %}
+        {% if page.profile.caption %}
+          <figcaption>{{ page.profile.caption }}</figcaption>
+        {% endif %}
+      </figure>
+    {% endif %}
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}

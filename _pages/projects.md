@@ -1,11 +1,11 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: Here are the technical projects I've done to date.
 nav: true
 nav_order: 3
-display_categories: [previous]
+display_categories: [current, previous]
 horizontal: false
 ---
 

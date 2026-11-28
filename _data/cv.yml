@@ -1,95 +1,89 @@
+- title: Work
+  type: time_table
+  contents:
+    - title: Software Engineer
+      institution: InstaLILY AI
+      icon: fa-solid fa-laptop-code
+      year: Jul 2026 – Present
+      maindescription: Forward-deployed engineer building agentic AI systems for clients; founding engineer of the London office.
+    - title: Associate AI Innovation Engineer
+      institution: Dojo
+      icon: fa-solid fa-credit-card
+      year: Sep 2025 – Mar 2026
+      maindescription: Built agentic LLM workflows for merchant risk assessment and a RAG-powered knowledge assistant.
+
+- title: Research
+  type: time_table
+  contents:
+    - title: Research Intern
+      institution: PAIR Lab, Imperial College London
+      icon: fa-solid fa-robot
+      year: Jun – Aug 2025
+      maindescription: Helped design an HRI study on robot advisor roles and built its experimental system on Nao and Misty robots.
+    - title: "MEng Project: Wearable Fetal Movement Sensor"
+      institution: Biomechatronics Lab, Imperial College London
+      icon: fa-solid fa-heart-pulse
+      year: 2023 – 2024
+      maindescription: Clinically validated a multi-modal wearable sensor and trained a transformer classifier on data from 50+ participants.
+
 - title: Education
   type: time_table
   contents:
-    - title: MEng Mechanical Engineering
+    - title: MEng Mechanical Engineering, First Class Honours
       institution: Imperial College London
-      year: 2024
-      description:
-        - First Class Honours
-        - "Relevant modules: Machine Learning, Advanced Control, Introduction to Robotics, Human Neuromechanical Control and Learning"
-    - title: Wimbledon High School
+      icon: fa-solid fa-graduation-cap
+      year: 2019 – 2024
+      maindescription: Arup Prize for the most meritorious third-year project. Modules included Machine Learning, Advanced Control, Robotics, and Human Neuromechanical Control and Learning.
+    - title: Secondary Education
       institution: Wimbledon High School, London
-      year: 2012 - 2019
-      description:
-        - Awarded GDST Lorna Cocking Scholarship and HSBC Scholarship
+      icon: fa-solid fa-school
+      year: 2012 – 2019
+      maindescription: GDST Lorna Cocking Scholarship and HSBC Scholarship.
 
-- title: Work Experience
-  type: time_table
-  contents:
-    - title: Associate AI Innovation Engineer
-      institution: Dojo
-      year: September 2025
-      description:
-        - Architected an agentic AI system for merchant risk assessment, scoping requirements with product stakeholders and orchestrating LLM chains with external API integration and structured output parsing to deliver end-to-end automation.
-        - Built a RAG-powered knowledge assistant on Vertex AI using LangChain and embedding-based retrieval, enabling CS advisors to query internal documentation via natural language, replacing manual document searches.
-        - Deployed AI services to GCP using Terraform for infrastructure-as-code and GitHub Actions for CI/CD, building production-grade pipelines within an Akka-based microservices architecture.
-    - title: Research Intern
-      institution: PAIR Lab, Imperial College London
-      year: June - August 2025
-      description:
-        - Designed and ran a human-robot interaction study investigating how robot authority roles (peer vs. leader) influence human decision-making in collaborative rescue scenarios.
-        - Built a mission-style experimental interface in Python (Tkinter) and programmed Nao and Misty robots via their Python SDKs to deliver autonomous verbal and gestural behaviours for controlled, repeatable trials.
-    - title: Preschool Teacher
-      institution: Keren's Nursery
-      year: 2022-2024
-      description:
-        - Undertook a full-time role during a pause from studies, gaining valuable soft skills through experience in a contrasting employment sector
-    - title: Physics Teaching Internship
-      institution: Department for Education
-      year: July 2023
-      description:
-        - Delivered a careers talk to female students interested in STEM, showcasing university projects and offering insights into pursuing further education in engineering.
-        - Taught and assisted in Physics lessons, demonstrating competency in explaining complex concepts clearly to students of varying abilities.
-    - title: Python, Maths, Physics Tutor
-      institution: FireTech Coding Camp Leader
-      year: 2022-2024
-      description:
-        - Led week-long Python coding camps for young teens, introducing them to programming fundamentals and fostering problem-solving skills.
-        - Regularly tutored students in A-Level and GCSE Maths and Physics.
-
-- title: Engineering Projects
-  type: time_table
-  contents:
-    - title: MNIST Digit Classifier
-      year: Present
-      description:
-        - Building, containerizing, and deploying a simple digit recognizer trained on the MNIST dataset.
-    - title: MEng Individual Project - A Wearable Sensor to Measure Fetal Movements
-      year: 2023-2024
-      description:
-        - Clinically validated a novel multi-modal wearable fetal movement monitor developed by the Imperial College Biomechatronics lab, enabling accurate at-home monitoring.
-    - title: Introduction to Robotics Projects
-      year: 2023-2024
-      description:
-        - Designed a 4-DoF robotic manipulator using SolidWorks, performing kinematic analysis, and computational validation in MATLAB.
-        - Developed a mobile robot to follow a path by extracting spatial map features using computer vision, applying algorithms to process and analyze map data for pathfinding.
-    - title: Award-Winning 3rd Year Design, Make and Test Project
-      year: 2022-2023
-      description:
-        - Awarded Arup Prize for Third Year Group Project.
-        - Designed a menstrual product testing rig to address the lack of safety standards surrounding menstrual products and serve as a new regulated standard.
-
-- title: Professional Development
+- title: Certifications
   type: time_table
   contents:
     - title: Self-Driving Cars Specialization
       institution: University of Toronto
-      year: September 2023
-      description:
-        - "Completed a four-course specialization consisting of: Introduction to Self-Driving Cars, State Estimation and Localization, Visual Perception, and Motion Planning."
-    - title: Introduction to Programming the Internet of Things Specialization
+      icon: fa-solid fa-certificate
+      year: Sep 2023
+      maindescription: State estimation, localisation, visual perception and motion planning.
+    - title: Programming the Internet of Things Specialization
       institution: University of California, Irvine
-      year: August 2023
-      description:
-        - Gained hands-on experience in C programming with Arduino, Linux systems using Raspberry Pi, and the fundamentals of Internet of Things (IoT) and Embedded Systems.
-    - title: Wellbeing Rep for the Women in Mechanical Engineering Society
-      year: 2021-2022
-      description:
-        - Founded the new Women in Mechanical Engineering Society at Imperial College to address the challenges of gender inequality in STEM.
-        - Created a supportive community and provided opportunities for female students in a male-dominated field.
+      icon: fa-solid fa-certificate
+      year: Aug 2023
+      maindescription: Embedded C on Arduino and Linux on Raspberry Pi.
+    - title: Introduction to Embedded Machine Learning
+      institution: Edge Impulse
+      icon: fa-solid fa-certificate
+      year: Jun 2023
+      maindescription: Machine learning on microcontrollers and other embedded devices.
 
-- title: Other Interests
-  type: list
+- title: Teaching & Outreach
+  type: time_table
   contents:
-    - <u>Languages:</u> English, Tamil, Spanish
-    - <u>Hobbies:</u> Salsa and Bachata Dance, Cycling
+    - title: "Host and Speaker, Mochi & Code"
+      institution: InstaLILY AI
+      icon: fa-solid fa-microphone
+      year: Nov 2026
+      maindescription: Hosted InstaLILY's first UK Women in AI event for 40 attendees, and designed and presented its Chaos CAPTCHA coding challenge.
+    - title: Preschool Teacher
+      institution: Keren's Nursery
+      icon: fa-solid fa-children
+      year: 2022 – 2024
+      maindescription: Worked part-time alongside my studies.
+    - title: Physics Teaching Intern
+      institution: Department for Education
+      icon: fa-solid fa-chalkboard-user
+      year: Jul 2023
+      maindescription: Taught physics lessons and gave a STEM careers talk to female students.
+    - title: Coding Camp Leader and Tutor
+      institution: FireTech
+      icon: fa-solid fa-code
+      year: 2022 – 2024
+      maindescription: Led Python coding camps for teenagers and tutored GCSE and A-Level maths and physics.
+    - title: Wellbeing Rep, Founding Committee
+      institution: WiME Society, Imperial College London
+      icon: fa-solid fa-people-group
+      year: 2021 – 2022
+      maindescription: Helped found the Women in Mechanical Engineering (WiME) Society at Imperial, supporting female students in STEM.

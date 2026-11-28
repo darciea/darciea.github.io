@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Robotics Manipulator
+title: Robotics manipulator
 description: Designing a 4 DoF manipulator and deriving its kinematics.
 img: assets/img/Manip.png
 importance: 2

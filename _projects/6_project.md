@@ -1,11 +1,13 @@
 ---
 layout: page
-title: Menstrual Product Testing Rig
+title: Menstrual product testing rig
 description: Design, make and test project to develop a rig to test menstrual products in a representative and replicable manner.
 img: assets/img/menstrual.jpg
 importance: 4
 category: previous
 ---
+
+<p class="status-note"><strong>Award:</strong> Arup Prize for the most meritorious third-year project.</p>
 
 British Standards exist for the testing of nappies and incontinence pads, but *not* for the testing of menstrual products such as tampons and towels. This project aims to address this inequality.
 
@@ -26,7 +28,6 @@ The project was divided into three sub-groups:
     <div class="col-sm mt-0 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/3rdDMT.jpeg" title="example image" class="img-fluid rounded z-depth-1 w-75" %}
     </div>
-        <div class="text-muted small mt-2">🏆 Awarded Arup Prize for most meritorious 3rd year project.</div>
 </div>
 
 As members of the *Internal Surfaces and Grip* team, we focused on modelling the internal environment and mechanical properties of the vagina to enable *realistic and repeatable* product testing.

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Energy Saving Automatic Streetlights
+title: Energy saving automatic streetlights
 description: Implementing a working microprocessor based system to simulate automated streetlights.
 img: assets/img/streetlight.jpg
 importance: 3
