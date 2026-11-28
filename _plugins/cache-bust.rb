@@ -43,7 +43,9 @@ module Jekyll
     end
 
     def bust_css_cache(file_name)
-      CacheDigester.new(file_name: file_name, directory: 'assets/_sass').digest!
+      # Hash every Sass source (theme partials and the main stylesheet) so the
+      # URL changes whenever any style changes.
+      CacheDigester.new(file_name: file_name, directory: '{_sass,assets/css}').digest!
     end
   end
 end
